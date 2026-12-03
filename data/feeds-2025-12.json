@@ -3,28 +3,6 @@
   "title": "Planet AI",
   "items": [
     {
-      "id": "b19614ab5e314250",
-      "url": "https://siddhantkhare.com/writing/2025-year-in-review",
-      "title": "2025 was the year everything changed",
-      "summary": "Bought my first home. Gave my first international conference talk. Shipped AI tools used by Fortune 500 companies. My honest 2025 wrap.",
-      "date_published": "2025-12-31T00:00:00Z",
-      "authors": [
-        {
-          "name": "Siddhant Khare"
-        }
-      ],
-      "tags": [
-        "Tech",
-        "Development",
-        "AI",
-        "year-review",
-        "personal",
-        "career"
-      ],
-      "_signal_feed_title": "Siddhant Khare",
-      "_signal_feed_url": "https://siddhantkhare.com"
-    },
-    {
       "id": "4924f3b6a9874b89",
       "url": "https://steipete.me/posts/2025/shipping-at-inference-speed/",
       "title": "Shipping at Inference-Speed",
@@ -38,28 +16,6 @@
       ],
       "_signal_feed_title": "Peter Steinberger",
       "_signal_feed_url": "https://steipete.me/"
-    },
-    {
-      "id": "c4eb80e3481d2f6a",
-      "url": "https://dev.to/siddhantkcode/the-engineering-guide-to-context-window-efficiency-202b",
-      "title": "The Engineering guide to Context window efficiency",
-      "summary": "A deep dive into semantic deduplication for LLM context windows     If you're building with RAG...",
-      "date_published": "2025-12-23T08:28:57Z",
-      "authors": [
-        {
-          "name": "Siddhant Khare"
-        }
-      ],
-      "tags": [
-        "Tech",
-        "Development",
-        "AI",
-        "llm",
-        "rag",
-        "programming"
-      ],
-      "_signal_feed_title": "Siddhant Khare",
-      "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
       "id": "5bf3a3e68c2e6911",
@@ -155,6 +111,6 @@
       "_signal_feed_url": "https://www.fast.ai/"
     }
   ],
-  "_signal_generated": "2026-12-02T14:51:08Z",
+  "_signal_generated": "2026-12-03T19:17:26Z",
   "_signal_period": "2025-12"
 }

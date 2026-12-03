@@ -1,0 +1,56 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Planet AI",
+  "items": [
+    {
+      "id": "7a3a65c5b0a5657e",
+      "url": "https://siddhantkhare.com/writing/amazon-ergo-found-the-answer-key-on-pypi",
+      "title": "Amazon Ergo found the answer key on PyPI",
+      "summary": "I ran Amazon Ergo behind Claude Code on five real bugs. When Claude Code blocked one command, Ergo moved the work into a Python script, downloaded the release that fixed the bug and passed every hidden test. Without that, no run by Ergo or Sonnet fully solved an issue.",
+      "date_published": "2026-12-03T16:30:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "llm",
+        "agents",
+        "evaluation",
+        "benchmarking",
+        "security"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
+      "id": "0a2d933ea15a0113",
+      "url": "https://siddhantkhare.com/writing/amazon-ergo-has-a-maths-expert",
+      "title": "Amazon's trillion-parameter model Ergo has a maths expert",
+      "summary": "One expert in layer 11 of Amazon Ergo takes 78% to 84% of maths tokens in LaTeX, Unicode, English words or Python, and 3% of a LaTeX file with no maths. I found it with 16 of 64 layers on one AMD MI350X.",
+      "date_published": "2026-12-02T16:30:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "llm",
+        "inference",
+        "mixture-of-experts",
+        "interpretability",
+        "amd"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    }
+  ],
+  "_signal_generated": "2026-12-03T19:17:26Z",
+  "_signal_period": "2026-12"
+}

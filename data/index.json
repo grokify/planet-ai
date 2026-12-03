@@ -1,7 +1,12 @@
 {
-  "generated": "2026-12-02T14:51:08.528637256Z",
+  "generated": "2026-12-03T19:17:26.220536603Z",
   "title": "Planet AI",
   "files": [
+    {
+      "month": "2026-12",
+      "filename": "feeds-2026-12.json",
+      "count": 2
+    },
     {
       "month": "2026-11",
       "filename": "feeds-2026-11.json",
@@ -60,7 +65,7 @@
     {
       "month": "2025-12",
       "filename": "feeds-2025-12.json",
-      "count": 9
+      "count": 7
     },
     {
       "month": "2025-11",
