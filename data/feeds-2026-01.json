@@ -143,28 +143,6 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "fdb3013129505aaa",
-      "url": "https://dev.to/siddhantkcode/containers-arent-a-sandbox-for-ai-agents-215o",
-      "title": "Containers aren’t a sandbox for AI agents",
-      "summary": "Where containers stop being simple   Containers are sold as a solved abstraction. You...",
-      "date_published": "2026-01-10T18:04:07Z",
-      "authors": [
-        {
-          "name": "Siddhant Khare"
-        }
-      ],
-      "tags": [
-        "Tech",
-        "Development",
-        "AI",
-        "security",
-        "containers",
-        "programming"
-      ],
-      "_signal_feed_title": "Siddhant Khare",
-      "_signal_feed_url": "https://siddhantkhare.com"
-    },
-    {
       "id": "70cc4a4b502662f4",
       "url": "https://blog.d11r.eu/rationality-skills/",
       "title": "On rationality skills",
@@ -194,6 +172,6 @@
       "_signal_feed_url": "https://lalitm.com/"
     }
   ],
-  "_signal_generated": "2026-12-07T05:59:58Z",
+  "_signal_generated": "2026-12-07T19:01:37Z",
   "_signal_period": "2026-01"
 }
