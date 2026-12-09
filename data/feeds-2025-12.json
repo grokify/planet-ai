@@ -91,11 +91,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "b85bef45824a14fa",
+      "id": "f7bd7e7972abcb7e",
       "url": "https://www.fast.ai/posts/2025-12-03-boredom/",
       "title": "Stop Saying Boredom is Good for Kids",
       "summary": " Chronic boredom causes stress, disengagement, and poor well-being in adults. So why do we glorify it for children? ",
-      "date_published": "2025-12-02T14:00:00Z",
+      "date_published": "2025-12-02T13:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -111,6 +111,6 @@
       "_signal_feed_url": "https://www.fast.ai/"
     }
   ],
-  "_signal_generated": "2026-12-08T23:01:49Z",
+  "_signal_generated": "2026-12-09T09:26:25Z",
   "_signal_period": "2025-12"
 }

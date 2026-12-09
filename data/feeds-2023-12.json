@@ -42,11 +42,11 @@
       "_signal_feed_url": "https://reorx.com/"
     },
     {
-      "id": "14d4c2271a965318",
+      "id": "6e255e345dd519da",
       "url": "https://www.fast.ai/posts/2023-12-12-launch.html",
       "title": "A new old kind of R\u0026D lab",
       "summary": " Answer.AI is a new kind of AI R\u0026D lab which creates practical end-user products based on foundational research breakthroughs. ",
-      "date_published": "2023-12-11T14:00:00Z",
+      "date_published": "2023-12-11T13:00:00Z",
       "authors": [
         {
           "name": "Jeremy Howard"
@@ -63,6 +63,6 @@
       "_signal_feed_url": "https://www.fast.ai/"
     }
   ],
-  "_signal_generated": "2026-12-08T23:01:49Z",
+  "_signal_generated": "2026-12-09T09:26:25Z",
   "_signal_period": "2023-12"
 }
