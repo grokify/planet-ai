@@ -3,6 +3,29 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "01b643428139b0e2",
+      "url": "https://siddhantkhare.com/writing/what-your-next-coding-agent-can-learn-from-the-last-run",
+      "title": "What your next coding agent can learn from the last run",
+      "summary": "A Mattermost check went green with three tests still failing. Here’s what that run left behind for the next one.",
+      "date_published": "2026-12-11T00:00:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "agents",
+        "code-review",
+        "testing",
+        "research"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "0932e0d1cac08295",
       "url": "https://lalitm.com/staff-engineering-is-a-spectrum/",
       "title": "Staff engineering is a spectrum",
@@ -110,6 +133,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-11T13:31:08Z",
+  "_signal_generated": "2026-12-12T09:08:09Z",
   "_signal_period": "2026-12"
 }
