@@ -3,6 +3,26 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "5fe4dc39ba725391",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "title": "Debugging Routers",
+      "content_html": "\u003cp\u003eI have been using \u003ca href=\"https://pi.dev/\"\u003ePi\u003c/a\u003e quite excessively for things that are\nnot coding.  In particular, troubleshooting.  Because it runs in a terminal, you\ncan have it running on remote servers trivially and even in recovery consoles.\u003c/p\u003e\n\u003cp\u003eModels for a while have also been really quite good at debugging networking\nequipment.  Except that when that is your actual internet, then having it mess\nwith the router often means that it loses connection to the token source, as it\nneeds an internet connection to work.\u003c/p\u003e\n\u003cp\u003eLast night I asked my agent to have a look at the modem that the ISP gave me.\nThe customer support was already offline, and they did not send me the\ncredentials for the connection yet, but I knew they were somewhere in the rental\nmodem.  Pi within a minute found the credentials hidden in plain text on the\nHTML status page of the router.\u003c/p\u003e\n\u003cp\u003eHilariously enough though, my Netgear Orbi, on the other hand, gave me a 500\nInternal Server Error when I tried to save those credentials myself in the UI.\u003c/p\u003e\n\u003cp\u003eI then had the agent figure out what is going on.  Apparently, there were some\ninvisible hidden inputs with bad data that caused the issue.  But to make all\nof this work, the trick is to use an iPhone or other device with USB tethering\nand to have it prioritize this connection over the Wi-Fi.\u003c/p\u003e\n\u003cp\u003eIn \u003cstrong\u003eSystem Settings → Network → Set Service Order\u003c/strong\u003e and drag \u003cstrong\u003eiPhone USB\u003c/strong\u003e\nabove \u003cstrong\u003eWi-Fi\u003c/strong\u003e or whatever you use.  That was not entirely obvious from the\ndialog.  You can, however, also have your agent do the same thing.  With that, the\nMac uses the phone for internet access but can still talk to the router over\nWi-Fi.  If you tell it, it will also understand what is going on and issue the\nright commands to always do the requests to the right network to validate that\nstuff works.\u003c/p\u003e\n\u003cp\u003eAlso, a great use case is to have the agent just take a look at the networking\nsettings and see if it can optimize something.  In my case, it definitely\nidentified some rather unfortunate settings choices, and it managed to finally\nunfuck my IPv6 setup, which I just really did not have the motivation for myself.\u003c/p\u003e\n",
+      "summary": "\u003cp\u003eI have been using \u003ca href=\"https://pi.dev/\"\u003ePi\u003c/a\u003e quite excessively for things that are\nnot coding.  In particular, troubleshooting.  Because it runs in a terminal, you\ncan have it running on remote servers trivially and even in recovery consoles.\u003c/p\u003e\n\u003cp\u003eModels for a while have also been really quite good at debugging networking\nequipment.  Except that when that is your actual internet, then having it mess\nwith the router often means that it loses connection to the token source, as it\nneeds...",
+      "date_published": "2026-12-12T00:00:00Z",
+      "authors": [
+        {
+          "name": "Armin Ronacher"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Programming",
+        "Python"
+      ],
+      "_signal_feed_title": "Armin Ronacher's Thoughts and Writings",
+      "_signal_feed_url": "https://lucumr.pocoo.org/"
+    },
+    {
       "id": "01b643428139b0e2",
       "url": "https://siddhantkhare.com/writing/what-your-next-coding-agent-can-learn-from-the-last-run",
       "title": "What your next coding agent can learn from the last run",
@@ -133,6 +153,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-12T09:08:09Z",
+  "_signal_generated": "2026-12-13T03:51:55Z",
   "_signal_period": "2026-12"
 }
