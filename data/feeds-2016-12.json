@@ -18,6 +18,7 @@
         "Career",
         "Development",
         "Tech",
+        "Machine Learning",
         "Python"
       ],
       "_signal_feed_title": "Coffee and PI",
@@ -38,7 +39,8 @@
       "tags": [
         "Career",
         "Development",
-        "Tech"
+        "Tech",
+        "Machine Learning"
       ],
       "_signal_feed_title": "Coffee and PI",
       "_signal_feed_url": "https://lucijagregov.com"
@@ -59,7 +61,9 @@
         "Career",
         "Development",
         "Tech",
-        "Mathematical Physics"
+        "Mathematical Physics",
+        "Nonlinear systems",
+        "Solitons"
       ],
       "_signal_feed_title": "Coffee and PI",
       "_signal_feed_url": "https://lucijagregov.com"
@@ -81,6 +85,8 @@
         "Development",
         "Tech",
         "Mathematical Physics",
+        "Nonlinear systems",
+        "Solitons",
         "Complex systems",
         "Hilbert space",
         "Lax pair",
@@ -106,10 +112,12 @@
         "Development",
         "Tech",
         "Mathematical Physics",
+        "Solitons",
         "Complex systems",
         "Hilbert space",
         "Lax pair",
         "Nonlinear Schrödinger Equation",
+        "Nonlinear systems",
         "Partial Differential Equations",
         "Pauli matrices"
       ],
@@ -117,6 +125,6 @@
       "_signal_feed_url": "https://lucijagregov.com"
     }
   ],
-  "_signal_generated": "2026-12-14T12:16:10Z",
+  "_signal_generated": "2026-12-15T13:40:37Z",
   "_signal_period": "2016-12"
 }

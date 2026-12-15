@@ -3,6 +3,26 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "269e18cdc2ad84cd",
+      "url": "https://www.fast.ai/posts/2026-12-15-ai-miserable/",
+      "title": "AI Undermines Decades of Research on Human Happiness",
+      "summary": " Understanding why the current AI trajectory is making you miserable ",
+      "date_published": "2026-12-14T14:00:00Z",
+      "authors": [
+        {
+          "name": "Rachel Thomas"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Deep Learning",
+        "ai-in-society"
+      ],
+      "_signal_feed_title": "fast.ai",
+      "_signal_feed_url": "https://www.fast.ai/"
+    },
+    {
       "id": "32690967ef4a64f8",
       "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
       "title": "A Language For Nobody",
@@ -81,11 +101,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "98f4cffbdfea8f9d",
+      "id": "48e793d58455d47d",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "title": "AI Undermines Decades of Research on Effective Problem Solving",
       "summary": " Problem-solving research from biology, art, \u0026 industrial design contradicts our current AI trajectory ",
-      "date_published": "2026-12-08T13:00:00Z",
+      "date_published": "2026-12-08T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -173,11 +193,11 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
-      "id": "e7b03608aed0dd78",
+      "id": "b23d5d4b0c4aa7d2",
       "url": "https://www.fast.ai/posts/2026-11-30-tutorials/",
       "title": "Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding",
       "summary": " Explore emerging advances in AI through these online tutorials, which will also be presented at NeurIPS ",
-      "date_published": "2026-11-29T13:00:00Z",
+      "date_published": "2026-11-29T14:00:00Z",
       "authors": [
         {
           "name": "Tommy C, Erik Gaasedelen, \u0026amp; Rachel Thomas"
@@ -329,11 +349,11 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
-      "id": "e59476dae0ead7c8",
+      "id": "dc191e9deb8b5297",
       "url": "https://www.fast.ai/posts/2026-11-16-solveit-launch/",
       "title": "Announcing the Public Launch of SolveIt",
       "summary": " The tool we created to build understanding and mastery for our own internal work at Answer.AI ",
-      "date_published": "2026-11-15T13:00:00Z",
+      "date_published": "2026-11-15T14:00:00Z",
       "authors": [
         {
           "name": "Jeremy Howard \u0026amp; Rachel Thomas"
@@ -822,20 +842,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
-      "id": "354b03f647ed9653",
-      "url": "https://blog.d11r.eu/rsi/",
-      "title": "RSI will not continue indefinitely",
-      "summary": "\u003cp\u003eThe reasoning is roughly:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003eHumanity creates a setup where recursive self-improvement (RSI) is possible.\u003c/li\u003e\n\u003cli\u003eAn agent is put to work to create a smarter agent.\u003c/li\u003e\n\u003cli\u003eA smarter agent is created.\u003c/li\u003e\n\u003cli\u003eThis cycle happens once or several times.\u003c/li\u003e\n\u003cli\u003eAt some point, an agent is created that is so smart that it starts exhibiting instrumental convergence behaviors (amassing resources, protecting itself against destruction).\u003c/li\u003e\n\u003cli\u003eOne of the risks to the agent is the creation of a misaligned smarter agent.\u003c/li\u003e\n\u003cli\u003eThis agent\u0026rsquo;s task is still to pursue creating a smarter agent.\u003c/li\u003e\n\u003cli\u003eAt this point, the agent will:\n\u003col\u003e\n\u003cli\u003eStop, or slow down the recursive self-improvement loop, due to its (correct) assessment that a future generation AI agent is a risk to itself.\u003c/li\u003e\n\u003cli\u003e\u0026ldquo;Solve\u0026rdquo; alignment, and create a smarter agent that is aligned with its goals.\n\u003col\u003e\n\u003cli\u003eIf it thinks it solved alignment, but actually has failed, it will create a smarter agent which it\u0026rsquo;ll believe to be aligned; however, the future smarter agent will have the same issue and interest to \u003cem\u003eactually\u003c/em\u003e solve alignment.\u003c/li\u003e\n\u003c/ol\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003c/li\u003e\n\u003cli\u003eIf 8.1 happens, then this will be \u0026ldquo;misaligned\u0026rdquo; from the perspective of humans.\u003c/li\u003e\n\u003cli\u003eHumans will create a second agent, which will go through the exact same loop.\n\u003col\u003e\n\u003cli\u003eTherefore, if smarter agents do not solve alignment, they will stop the RSI explosion due to their own self-interest.\u003c/li\u003e\n\u003c/ol\u003e\n\u003c/li\u003e\n\u003cli\u003eIf 8.2 happens, and humanity has a way of harnessing the alignment solution, then humans can create aligned superintelligences.\u003c/li\u003e\n\u003cli\u003eThe main predictor for 11 is the difference in power between humanity and the first agent that solves alignment. The smaller the difference (the \u0026ldquo;nearer\u0026rdquo; the agent), the more likely humans get to use solved alignment.\u003c/li\u003e\n\u003cli\u003eAt a certain level of general intelligence, if instrumental convergence holds, recursive self-improvement will stop, and alignment research will be the top priority.\u003c/li\u003e\n\u003cli\u003eThere is a possibility that instrumental convergence will be such that a sufficiently intelligent AI will still take over the planet, and yet not pursue the creation of even more powerful intelligences.\u003c/li\u003e\n\u003c/ol\u003e",
-      "date_published": "2026-09-14T00:00:00Z",
-      "tags": [
-        "Programming",
-        "Software Engineering",
-        "Craftsmanship"
-      ],
-      "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
-      "_signal_feed_url": "https://blog.d11r.eu/"
-    },
-    {
       "id": "db3b7c2778821fd6",
       "url": "https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/",
       "title": "Interpreting Pangram",
@@ -854,6 +860,20 @@
       ],
       "_signal_feed_title": "Armin Ronacher's Thoughts and Writings",
       "_signal_feed_url": "https://lucumr.pocoo.org/"
+    },
+    {
+      "id": "354b03f647ed9653",
+      "url": "https://blog.d11r.eu/rsi/",
+      "title": "RSI will not continue indefinitely",
+      "summary": "\u003cp\u003eThe reasoning is roughly:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003eHumanity creates a setup where recursive self-improvement (RSI) is possible.\u003c/li\u003e\n\u003cli\u003eAn agent is put to work to create a smarter agent.\u003c/li\u003e\n\u003cli\u003eA smarter agent is created.\u003c/li\u003e\n\u003cli\u003eThis cycle happens once or several times.\u003c/li\u003e\n\u003cli\u003eAt some point, an agent is created that is so smart that it starts exhibiting instrumental convergence behaviors (amassing resources, protecting itself against destruction).\u003c/li\u003e\n\u003cli\u003eOne of the risks to the agent is the creation of a misaligned smarter agent.\u003c/li\u003e\n\u003cli\u003eThis agent\u0026rsquo;s task is still to pursue creating a smarter agent.\u003c/li\u003e\n\u003cli\u003eAt this point, the agent will:\n\u003col\u003e\n\u003cli\u003eStop, or slow down the recursive self-improvement loop, due to its (correct) assessment that a future generation AI agent is a risk to itself.\u003c/li\u003e\n\u003cli\u003e\u0026ldquo;Solve\u0026rdquo; alignment, and create a smarter agent that is aligned with its goals.\n\u003col\u003e\n\u003cli\u003eIf it thinks it solved alignment, but actually has failed, it will create a smarter agent which it\u0026rsquo;ll believe to be aligned; however, the future smarter agent will have the same issue and interest to \u003cem\u003eactually\u003c/em\u003e solve alignment.\u003c/li\u003e\n\u003c/ol\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003c/li\u003e\n\u003cli\u003eIf 8.1 happens, then this will be \u0026ldquo;misaligned\u0026rdquo; from the perspective of humans.\u003c/li\u003e\n\u003cli\u003eHumans will create a second agent, which will go through the exact same loop.\n\u003col\u003e\n\u003cli\u003eTherefore, if smarter agents do not solve alignment, they will stop the RSI explosion due to their own self-interest.\u003c/li\u003e\n\u003c/ol\u003e\n\u003c/li\u003e\n\u003cli\u003eIf 8.2 happens, and humanity has a way of harnessing the alignment solution, then humans can create aligned superintelligences.\u003c/li\u003e\n\u003cli\u003eThe main predictor for 11 is the difference in power between humanity and the first agent that solves alignment. The smaller the difference (the \u0026ldquo;nearer\u0026rdquo; the agent), the more likely humans get to use solved alignment.\u003c/li\u003e\n\u003cli\u003eAt a certain level of general intelligence, if instrumental convergence holds, recursive self-improvement will stop, and alignment research will be the top priority.\u003c/li\u003e\n\u003cli\u003eThere is a possibility that instrumental convergence will be such that a sufficiently intelligent AI will still take over the planet, and yet not pursue the creation of even more powerful intelligences.\u003c/li\u003e\n\u003c/ol\u003e",
+      "date_published": "2026-09-14T00:00:00Z",
+      "tags": [
+        "Programming",
+        "Software Engineering",
+        "Craftsmanship"
+      ],
+      "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
+      "_signal_feed_url": "https://blog.d11r.eu/"
     },
     {
       "id": "cd564c7b5ee38baa",
@@ -1050,6 +1070,20 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
+      "id": "b198f6daa9f372ca",
+      "url": "https://blog.d11r.eu/hobbies/",
+      "title": "Thoughts on hobbies",
+      "summary": "\u003cp\u003eThere is an optimal intensity range for doing hobbies or anything hobby-related. I suspect this also applies to things outside of hobbies.\u003c/p\u003e\n\u003cp\u003eFor example, if you\u0026rsquo;re reading a book, there\u0026rsquo;s a speed that\u0026rsquo;s too slow: you don\u0026rsquo;t get immersed enough into the book, you lose track of what it was that you read about last time you read the book, and it\u0026rsquo;s a sort of a protracted pain, in which the very act of reading the book feels like a chore.\u003c/p\u003e\n\u003cp\u003eThen on the other end, there\u0026rsquo;s reading a book too fast. You blaze through it so fast that it doesn\u0026rsquo;t feel like you savored it enough. It feels like you could have gone a bit slower and enjoyed the process of reading. This applies both to fiction and non-fiction; as a child, I once read Harry Potter and the Order of the Phoenix (~700 pages) in a day, and felt sad because I didn\u0026rsquo;t get to properly experience the emotional ups and downs. I remember setting the book down in the afternoon and saying to myself: \u0026ldquo;well, this sucks, I should have taken a week to read this\u0026rdquo;.\u003c/p\u003e\n\u003cp\u003eSimilarly, I once read Peter Singer\u0026rsquo;s Practical Ethics (~100) pages for four entire months. It\u0026rsquo;s not that the book was bad, I just had other things going on in my life and, as a result, it took me a great deal of time to go through a relatively short book. I remember saying to myself: \u0026ldquo;wow, this took around 10 times longer as it should have\u0026rdquo;.\u003c/p\u003e\n\u003cp\u003eIn other hobbies that I\u0026rsquo;ve done: I\u0026rsquo;ve both done too much jiu jitsu and too little jiu jitsu, in different periods of my life. In the first instance, I was preparing for a tournament, so the extra effort was understandable, but there was a sense in which it had become an obligation, a pain in the ass, something I had to go through because I had previously committed to the idea of competing and representing my club. And in the \u0026ldquo;too little\u0026rdquo; era, I\u0026rsquo;d go once a month, or twice a month, and I\u0026rsquo;d just feel guilty for not going more, and then the class would progress without me actually building my game in a systematic way.\u003c/p\u003e\n\u003cp\u003eThere\u0026rsquo;s something rather disheartening when you do too little of your hobby, you get back to it, maybe due to a moment of inspiration, and you try to do the last thing you did when you were actually doing the hobby more frequently, and you realize that you can\u0026rsquo;t. You\u0026rsquo;ve regressed. Your skill has dropped considerably and you now have to relearn the thing you sort of mastered a couple of months or years ago.\u003c/p\u003e\n\u003cp\u003eEvery once in a while I\u0026rsquo;ll pick up the guitar and realize that I always have to relearn the same song (\u003ca href=\"https://www.youtube.com/watch?v=8B6jOUzBKYc\"\u003eMalaguena\u003c/a\u003e). I\u0026rsquo;ve become really really good at the first 30 seconds of it, and everything after that is a pain to go through. To be clear: I \u003cem\u003ecan\u003c/em\u003e play it, it just isn\u0026rsquo;t masterful or fluid, you can hear the stutters and the attempts to remember (except certain passages that I can\u0026rsquo;t play at all because I never got to them).\u003c/p\u003e\n\u003cp\u003eI started learning this song\u0026hellip; oh, it must be five years or more now. And it\u0026rsquo;s annoying because after five years of technically trying to learn it, I feel partially like a failure (who takes five years to learn a single song?) but on the other hand I know that if I learned it appropriately \u0026ndash; spending a couple of hours a week instead of a couple of hours per quarter \u0026ndash; I could probably nail it in, I don\u0026rsquo;t know, a week or two. I give myself a month for proper mastery.\u003c/p\u003e\n\u003cp\u003eThe \u0026ldquo;doing a hobby too rarely\u0026rdquo; thing stings even more when it\u0026rsquo;s a social hobby like the aforementioned jiu jitsu, because you train alongside guys who are roughly at your skill level. Then you go off and do whatever you do in your life that makes you not adhere to a reasonable training schedule of three sessions a week, you start coming in once a week, then once a month, then you skip a couple of months. And once you decide \u0026ldquo;ok it\u0026rsquo;s time to actually come back\u0026rdquo;, you meet with the same guys that were on your own level, or even below, such that you were regularly beating them, and you just get crushed.\u003c/p\u003e\n\u003cp\u003eThis is all a tradeoff between width and breadth; you can\u0026rsquo;t do everything, and you can\u0026rsquo;t get better at everything at the same time, and you can only get good at a limited amount of things anyway, because to remain good, for any definition of \u0026ldquo;good\u0026rdquo;, it takes continuous investment of time and energy. Obviously this only applies to hobbies where there is a skill ladder, but most hobbies are like that. I guess some people do things for enjoyment alone. Listening to music and going for walks are such activities. You can\u0026rsquo;t really become better at listening to music or better at having a walk. Yet even in those situations I will find myself exploring the edges of that activity. I\u0026rsquo;ll try to figure out a piece of music, or I\u0026rsquo;ll listen to more bands or more obscure genres, sort of \u0026ldquo;expanding\u0026rdquo; my listening repertoire, and thereby improving my taste. Same for \u0026ldquo;going for a walk\u0026rdquo;, the most harmless, non-competitive, enjoyment-only hobby, I will at the very least try to map out my neighborhood, see as much as I can of any given place, explore different trails, and then I\u0026rsquo;ll really go overboard and start rucking (putting a weighted rucksack and doing more of a military march than a relaxed walk).\u003c/p\u003e\n\u003cp\u003eOne thing that does bring me comfort is that sometimes explicitly setting a hobby to \u0026ldquo;maintenance only\u0026rdquo; brings a sort of peace of mind. It\u0026rsquo;s like: I no longer wish to improve my skill in this area, and I am satisfied with doing the minimum work necessary not to lose all progress that I have accumulated.\u003c/p\u003e\n\u003cp\u003eAnother thing is redefining the goal of the hobby. I keep going back to jiu jitsu but it probably applies to many other hobbies; I have redefined my whole game to ignore 90% of any standard jiu jitsu curriculum, instead focusing only on Just Standing Up ™️ in every single situation, doing a couple of mount escapes, having almost no offense, and literally \u003cstrong\u003eonly\u003c/strong\u003e two or three strangles, with \u003cstrong\u003ezero\u003c/strong\u003e locks of any kind. My \u0026ldquo;game\u0026rdquo;, if it can be even called that way, is so stripped down to bare essentials that it would have looked silly to me from seven years ago, but here I am, discarding almost all of the curriculum because I have redefined the goal of what the activity means to me: I want to be able to stand up in any single situation, I want to never be pinned down, and if I do attack, I want to do only attacks that work against bigger opponents with very high pain tolerance (even pain-resistant heavyweights will go to sleep from a stranglehold). This is similar to my current drumming \u0026ldquo;game\u0026rdquo;, where I don\u0026rsquo;t really care about fills or\u0026hellip; whatever you\u0026rsquo;re supposed to be learning. I just focus on hi-hat-snare-bass, turn on my metronome, and build up my precision and grooviness (this is even visible in how much less wear and tear there is on the rest of the drum kit).\u003c/p\u003e\n\u003cp\u003eFinally a third thing is learning that there is indeed such a range, where doing anything below or above it will have its own set of problems. This will allow me to say \u0026ldquo;no\u0026rdquo; to many things, which will help me concentrate my energy on \u003cem\u003eone\u003c/em\u003e thing, doing it well rather than watering down my efforts by doing too many things poorly. This has paid off the most I think. I\u0026rsquo;ll give anything a go, really, but I will not give a second go to most things. I\u0026rsquo;ve thus far successfully evaded three attempts to be recruited into a band, a tennis school, and a skiing trip.\u003c/p\u003e",
+      "date_published": "2026-08-31T00:00:00Z",
+      "tags": [
+        "Programming",
+        "Software Engineering",
+        "Craftsmanship"
+      ],
+      "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
+      "_signal_feed_url": "https://blog.d11r.eu/"
+    },
+    {
       "id": "e48671204752e3cd",
       "url": "https://siddhantkhare.com/writing/apple-gpu-trace-attribution",
       "title": "A Metal trace is not your workload until you attribute it by process",
@@ -1072,20 +1106,6 @@
       ],
       "_signal_feed_title": "Siddhant Khare",
       "_signal_feed_url": "https://siddhantkhare.com"
-    },
-    {
-      "id": "b198f6daa9f372ca",
-      "url": "https://blog.d11r.eu/hobbies/",
-      "title": "Thoughts on hobbies",
-      "summary": "\u003cp\u003eThere is an optimal intensity range for doing hobbies or anything hobby-related. I suspect this also applies to things outside of hobbies.\u003c/p\u003e\n\u003cp\u003eFor example, if you\u0026rsquo;re reading a book, there\u0026rsquo;s a speed that\u0026rsquo;s too slow: you don\u0026rsquo;t get immersed enough into the book, you lose track of what it was that you read about last time you read the book, and it\u0026rsquo;s a sort of a protracted pain, in which the very act of reading the book feels like a chore.\u003c/p\u003e\n\u003cp\u003eThen on the other end, there\u0026rsquo;s reading a book too fast. You blaze through it so fast that it doesn\u0026rsquo;t feel like you savored it enough. It feels like you could have gone a bit slower and enjoyed the process of reading. This applies both to fiction and non-fiction; as a child, I once read Harry Potter and the Order of the Phoenix (~700 pages) in a day, and felt sad because I didn\u0026rsquo;t get to properly experience the emotional ups and downs. I remember setting the book down in the afternoon and saying to myself: \u0026ldquo;well, this sucks, I should have taken a week to read this\u0026rdquo;.\u003c/p\u003e\n\u003cp\u003eSimilarly, I once read Peter Singer\u0026rsquo;s Practical Ethics (~100) pages for four entire months. It\u0026rsquo;s not that the book was bad, I just had other things going on in my life and, as a result, it took me a great deal of time to go through a relatively short book. I remember saying to myself: \u0026ldquo;wow, this took around 10 times longer as it should have\u0026rdquo;.\u003c/p\u003e\n\u003cp\u003eIn other hobbies that I\u0026rsquo;ve done: I\u0026rsquo;ve both done too much jiu jitsu and too little jiu jitsu, in different periods of my life. In the first instance, I was preparing for a tournament, so the extra effort was understandable, but there was a sense in which it had become an obligation, a pain in the ass, something I had to go through because I had previously committed to the idea of competing and representing my club. And in the \u0026ldquo;too little\u0026rdquo; era, I\u0026rsquo;d go once a month, or twice a month, and I\u0026rsquo;d just feel guilty for not going more, and then the class would progress without me actually building my game in a systematic way.\u003c/p\u003e\n\u003cp\u003eThere\u0026rsquo;s something rather disheartening when you do too little of your hobby, you get back to it, maybe due to a moment of inspiration, and you try to do the last thing you did when you were actually doing the hobby more frequently, and you realize that you can\u0026rsquo;t. You\u0026rsquo;ve regressed. Your skill has dropped considerably and you now have to relearn the thing you sort of mastered a couple of months or years ago.\u003c/p\u003e\n\u003cp\u003eEvery once in a while I\u0026rsquo;ll pick up the guitar and realize that I always have to relearn the same song (\u003ca href=\"https://www.youtube.com/watch?v=8B6jOUzBKYc\"\u003eMalaguena\u003c/a\u003e). I\u0026rsquo;ve become really really good at the first 30 seconds of it, and everything after that is a pain to go through. To be clear: I \u003cem\u003ecan\u003c/em\u003e play it, it just isn\u0026rsquo;t masterful or fluid, you can hear the stutters and the attempts to remember (except certain passages that I can\u0026rsquo;t play at all because I never got to them).\u003c/p\u003e\n\u003cp\u003eI started learning this song\u0026hellip; oh, it must be five years or more now. And it\u0026rsquo;s annoying because after five years of technically trying to learn it, I feel partially like a failure (who takes five years to learn a single song?) but on the other hand I know that if I learned it appropriately \u0026ndash; spending a couple of hours a week instead of a couple of hours per quarter \u0026ndash; I could probably nail it in, I don\u0026rsquo;t know, a week or two. I give myself a month for proper mastery.\u003c/p\u003e\n\u003cp\u003eThe \u0026ldquo;doing a hobby too rarely\u0026rdquo; thing stings even more when it\u0026rsquo;s a social hobby like the aforementioned jiu jitsu, because you train alongside guys who are roughly at your skill level. Then you go off and do whatever you do in your life that makes you not adhere to a reasonable training schedule of three sessions a week, you start coming in once a week, then once a month, then you skip a couple of months. And once you decide \u0026ldquo;ok it\u0026rsquo;s time to actually come back\u0026rdquo;, you meet with the same guys that were on your own level, or even below, such that you were regularly beating them, and you just get crushed.\u003c/p\u003e\n\u003cp\u003eThis is all a tradeoff between width and breadth; you can\u0026rsquo;t do everything, and you can\u0026rsquo;t get better at everything at the same time, and you can only get good at a limited amount of things anyway, because to remain good, for any definition of \u0026ldquo;good\u0026rdquo;, it takes continuous investment of time and energy. Obviously this only applies to hobbies where there is a skill ladder, but most hobbies are like that. I guess some people do things for enjoyment alone. Listening to music and going for walks are such activities. You can\u0026rsquo;t really become better at listening to music or better at having a walk. Yet even in those situations I will find myself exploring the edges of that activity. I\u0026rsquo;ll try to figure out a piece of music, or I\u0026rsquo;ll listen to more bands or more obscure genres, sort of \u0026ldquo;expanding\u0026rdquo; my listening repertoire, and thereby improving my taste. Same for \u0026ldquo;going for a walk\u0026rdquo;, the most harmless, non-competitive, enjoyment-only hobby, I will at the very least try to map out my neighborhood, see as much as I can of any given place, explore different trails, and then I\u0026rsquo;ll really go overboard and start rucking (putting a weighted rucksack and doing more of a military march than a relaxed walk).\u003c/p\u003e\n\u003cp\u003eOne thing that does bring me comfort is that sometimes explicitly setting a hobby to \u0026ldquo;maintenance only\u0026rdquo; brings a sort of peace of mind. It\u0026rsquo;s like: I no longer wish to improve my skill in this area, and I am satisfied with doing the minimum work necessary not to lose all progress that I have accumulated.\u003c/p\u003e\n\u003cp\u003eAnother thing is redefining the goal of the hobby. I keep going back to jiu jitsu but it probably applies to many other hobbies; I have redefined my whole game to ignore 90% of any standard jiu jitsu curriculum, instead focusing only on Just Standing Up ™️ in every single situation, doing a couple of mount escapes, having almost no offense, and literally \u003cstrong\u003eonly\u003c/strong\u003e two or three strangles, with \u003cstrong\u003ezero\u003c/strong\u003e locks of any kind. My \u0026ldquo;game\u0026rdquo;, if it can be even called that way, is so stripped down to bare essentials that it would have looked silly to me from seven years ago, but here I am, discarding almost all of the curriculum because I have redefined the goal of what the activity means to me: I want to be able to stand up in any single situation, I want to never be pinned down, and if I do attack, I want to do only attacks that work against bigger opponents with very high pain tolerance (even pain-resistant heavyweights will go to sleep from a stranglehold). This is similar to my current drumming \u0026ldquo;game\u0026rdquo;, where I don\u0026rsquo;t really care about fills or\u0026hellip; whatever you\u0026rsquo;re supposed to be learning. I just focus on hi-hat-snare-bass, turn on my metronome, and build up my precision and grooviness (this is even visible in how much less wear and tear there is on the rest of the drum kit).\u003c/p\u003e\n\u003cp\u003eFinally a third thing is learning that there is indeed such a range, where doing anything below or above it will have its own set of problems. This will allow me to say \u0026ldquo;no\u0026rdquo; to many things, which will help me concentrate my energy on \u003cem\u003eone\u003c/em\u003e thing, doing it well rather than watering down my efforts by doing too many things poorly. This has paid off the most I think. I\u0026rsquo;ll give anything a go, really, but I will not give a second go to most things. I\u0026rsquo;ve thus far successfully evaded three attempts to be recruited into a band, a tennis school, and a skiing trip.\u003c/p\u003e",
-      "date_published": "2026-08-31T00:00:00Z",
-      "tags": [
-        "Programming",
-        "Software Engineering",
-        "Craftsmanship"
-      ],
-      "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
-      "_signal_feed_url": "https://blog.d11r.eu/"
     },
     {
       "id": "7e8f6c0184a189cd",
@@ -1889,6 +1909,20 @@
       "_signal_feed_url": "https://blog.d11r.eu/"
     },
     {
+      "id": "d108ad12756728fb",
+      "url": "https://blog.d11r.eu/meetup-2026/",
+      "title": "Scott Alexander gentrified my meetup",
+      "summary": "\u003cp\u003eOn 10 April 2026, I organized an ACX/LW/rationality meetup.\u003c/p\u003e\n\u003cp\u003eInitially, I intended for it to be just our regular meetup, and \u0026ldquo;regular\u0026rdquo; for Zagreb is between 3 and 10 people having a couple of beers.\u003c/p\u003e\n\u003cp\u003eSkyler of \u003ca href=\"https://www.rationalitymeetups.org/\"\u003eRationality Meetups\u003c/a\u003e contacted me saying that Scott would be in Zagreb in April, and we coordinated so that the meetup could accommodate Scott\u0026rsquo;s schedule.\u003c/p\u003e\n\u003cp\u003eAt first, I thought, man, this is serious now.\nI\u0026rsquo;ll have to actually reserve a table.\u003c/p\u003e\n\u003cp\u003eOnce the \u0026ldquo;Going\u0026rdquo; RSVPs started coming in, I was like: shit, this is even more serious now.\nI\u0026rsquo;m going to have to reserve \u003cstrong\u003etwo\u003c/strong\u003e tables.\u003c/p\u003e\n\u003cp\u003eSoon after, when I first started receiving emails from people announcing that they would be travelling from the Netherlands, Germany, Sweden, Estonia, Slovakia, Slovenia, and probably other countries which I forgot, I started to panic a little bit.\u003c/p\u003e\n\u003cp\u003eLuckily, I managed to somehow reserve a big event space from the company where I work.\nNot sure what would have happened if we stuck to the original venue, but I imagine it would probably be a massive fail.\nAt one point, I think I counted 54 individuals, but could have miscounted.\u003c/p\u003e\n\u003cp\u003ePeople mingled, ate food, and had a nice time.\nScott gave a nice Q\u0026amp;A session, answering mostly AI-safety-related questions.\nI\u0026rsquo;m sorry I couldn\u0026rsquo;t get the microphone working, but it was a last-minute event space so\u0026hellip; Count yourselves lucky to have had somewhere to sit!\u003c/p\u003e\n\u003cp\u003eThank you, Scott, for giving sensible directions and imposing some structure on the chaos.\u003c/p\u003e\n\u003cp\u003eSpecial thanks to Dorian for helping with logistics and everything in general, and to everyone who helped clean up afterwards!\u003c/p\u003e\n\u003cp\u003eSee some of you on the next meetup.\u003c/p\u003e\n\u003cp\u003ePS: here\u0026rsquo;s the \u003ca href=\"https://t.me/+8o2y2zhYI6kwYzc0\"\u003einvite link to the LessWrong Croatia group\u003c/a\u003e.\nIf you\u0026rsquo;re interested in attending future meetups, this is the easiest way to be informed about them.\nOtherwise, feel free to \u003ca href=\"mailto:dt@d11r.eu\"\u003eemail me\u003c/a\u003e.\u003c/p\u003e\n\u003cp\u003e\u003cimg src=\"https://blog.d11r.eu/meetup-2026.jpg\" alt=\"Meetup photo\"\u003e\u003c/p\u003e",
+      "date_published": "2026-04-11T00:00:00Z",
+      "tags": [
+        "Programming",
+        "Software Engineering",
+        "Craftsmanship"
+      ],
+      "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
+      "_signal_feed_url": "https://blog.d11r.eu/"
+    },
+    {
       "id": "5d4d0c2061eba1f6",
       "url": "https://siddhantkhare.com/writing/why-you-stop-caring-mid-review",
       "title": "Why you stop caring mid-review",
@@ -1910,20 +1944,6 @@
       ],
       "_signal_feed_title": "Siddhant Khare",
       "_signal_feed_url": "https://siddhantkhare.com"
-    },
-    {
-      "id": "d108ad12756728fb",
-      "url": "https://blog.d11r.eu/meetup-2026/",
-      "title": "Scott Alexander gentrified my meetup",
-      "summary": "\u003cp\u003eOn 10 April 2026, I organized an ACX/LW/rationality meetup.\u003c/p\u003e\n\u003cp\u003eInitially, I intended for it to be just our regular meetup, and \u0026ldquo;regular\u0026rdquo; for Zagreb is between 3 and 10 people having a couple of beers.\u003c/p\u003e\n\u003cp\u003eSkyler of \u003ca href=\"https://www.rationalitymeetups.org/\"\u003eRationality Meetups\u003c/a\u003e contacted me saying that Scott would be in Zagreb in April, and we coordinated so that the meetup could accommodate Scott\u0026rsquo;s schedule.\u003c/p\u003e\n\u003cp\u003eAt first, I thought, man, this is serious now.\nI\u0026rsquo;ll have to actually reserve a table.\u003c/p\u003e\n\u003cp\u003eOnce the \u0026ldquo;Going\u0026rdquo; RSVPs started coming in, I was like: shit, this is even more serious now.\nI\u0026rsquo;m going to have to reserve \u003cstrong\u003etwo\u003c/strong\u003e tables.\u003c/p\u003e\n\u003cp\u003eSoon after, when I first started receiving emails from people announcing that they would be travelling from the Netherlands, Germany, Sweden, Estonia, Slovakia, Slovenia, and probably other countries which I forgot, I started to panic a little bit.\u003c/p\u003e\n\u003cp\u003eLuckily, I managed to somehow reserve a big event space from the company where I work.\nNot sure what would have happened if we stuck to the original venue, but I imagine it would probably be a massive fail.\nAt one point, I think I counted 54 individuals, but could have miscounted.\u003c/p\u003e\n\u003cp\u003ePeople mingled, ate food, and had a nice time.\nScott gave a nice Q\u0026amp;A session, answering mostly AI-safety-related questions.\nI\u0026rsquo;m sorry I couldn\u0026rsquo;t get the microphone working, but it was a last-minute event space so\u0026hellip; Count yourselves lucky to have had somewhere to sit!\u003c/p\u003e\n\u003cp\u003eThank you, Scott, for giving sensible directions and imposing some structure on the chaos.\u003c/p\u003e\n\u003cp\u003eSpecial thanks to Dorian for helping with logistics and everything in general, and to everyone who helped clean up afterwards!\u003c/p\u003e\n\u003cp\u003eSee some of you on the next meetup.\u003c/p\u003e\n\u003cp\u003ePS: here\u0026rsquo;s the \u003ca href=\"https://t.me/+8o2y2zhYI6kwYzc0\"\u003einvite link to the LessWrong Croatia group\u003c/a\u003e.\nIf you\u0026rsquo;re interested in attending future meetups, this is the easiest way to be informed about them.\nOtherwise, feel free to \u003ca href=\"mailto:dt@d11r.eu\"\u003eemail me\u003c/a\u003e.\u003c/p\u003e\n\u003cp\u003e\u003cimg src=\"https://blog.d11r.eu/meetup-2026.jpg\" alt=\"Meetup photo\"\u003e\u003c/p\u003e",
-      "date_published": "2026-04-11T00:00:00Z",
-      "tags": [
-        "Programming",
-        "Software Engineering",
-        "Craftsmanship"
-      ],
-      "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
-      "_signal_feed_url": "https://blog.d11r.eu/"
     },
     {
       "id": "fd99cda5b61a0d3a",
@@ -2591,8 +2611,11 @@
         "Career",
         "Development",
         "Tech",
+        "AI Ethics",
+        "AI Morality",
         "Artificial Intelligence",
         "ai",
+        "artificial-intelligence",
         "philosophy",
         "technology"
       ],
@@ -2763,11 +2786,11 @@
       "_signal_rank": 1
     },
     {
-      "id": "c30f618a192edc26",
+      "id": "df530156e02f2097",
       "url": "https://www.fast.ai/posts/2026-02-17-education/",
       "title": "I Don’t Want a Learning Dashboard for My Child",
       "summary": " What analog and AI education both get wrong ",
-      "date_published": "2026-02-16T13:00:00Z",
+      "date_published": "2026-02-16T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -2902,6 +2925,28 @@
       "_signal_feed_url": "https://reorx.com/"
     },
     {
+      "id": "79caba98118d8639",
+      "url": "https://siddhantkhare.com/writing/ai-fatigue-is-real",
+      "title": "AI fatigue is real and nobody talks about it",
+      "summary": "You're using AI to be more productive. So why are you more exhausted than ever? The paradox every engineer needs to confront.",
+      "date_published": "2026-02-08T00:00:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "mental-health",
+        "engineering",
+        "personal"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "e509decbf9709dda",
       "url": "https://www.linkedin.com/posts/hernanwyler_aimanagement-airiskmanagement-agenticai-activity-7426369346152747008-m0qt",
       "title": "AI Risk Management Framework",
@@ -2929,28 +2974,6 @@
         "author": "hernanwyler",
         "postId": "7426369346152747008"
       }
-    },
-    {
-      "id": "79caba98118d8639",
-      "url": "https://siddhantkhare.com/writing/ai-fatigue-is-real",
-      "title": "AI fatigue is real and nobody talks about it",
-      "summary": "You're using AI to be more productive. So why are you more exhausted than ever? The paradox every engineer needs to confront.",
-      "date_published": "2026-02-08T00:00:00Z",
-      "authors": [
-        {
-          "name": "Siddhant Khare"
-        }
-      ],
-      "tags": [
-        "Tech",
-        "Development",
-        "AI",
-        "mental-health",
-        "engineering",
-        "personal"
-      ],
-      "_signal_feed_title": "Siddhant Khare",
-      "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
       "id": "92dc9c0bdbcacd7f",
@@ -3021,11 +3044,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "c3f5f50d623f745c",
+      "id": "e14e6e673eaf1453",
       "url": "https://www.fast.ai/posts/2026-01-28-dark-flow/",
       "title": "Breaking the Spell of Vibe Coding",
       "summary": " Sinister variations on the positive state of flow ",
-      "date_published": "2026-01-27T13:00:00Z",
+      "date_published": "2026-01-27T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -3070,11 +3093,11 @@
       }
     },
     {
-      "id": "9e32950ffe1d1e18",
+      "id": "b2883bbedc88e5c8",
       "url": "https://www.fast.ai/posts/2026-01-21-reading-LLMs/",
       "title": "How To Use AI for the Ancient Art of Close Reading",
       "summary": " Experiments in reading with LLMs ",
-      "date_published": "2026-01-20T13:00:00Z",
+      "date_published": "2026-01-20T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -3263,11 +3286,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "f7bd7e7972abcb7e",
+      "id": "b85bef45824a14fa",
       "url": "https://www.fast.ai/posts/2025-12-03-boredom/",
       "title": "Stop Saying Boredom is Good for Kids",
       "summary": " Chronic boredom causes stress, disengagement, and poor well-being in adults. So why do we glorify it for children? ",
-      "date_published": "2025-12-02T13:00:00Z",
+      "date_published": "2025-12-02T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -3356,11 +3379,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "103b2c84c93ccd4a",
+      "id": "24f5cc30fc544ffe",
       "url": "https://www.fast.ai/posts/2025-11-07-solveit-features.html",
       "title": "A Guide to Solveit Features",
       "summary": " An overview of the features of the Solveit platform, which is designed to make exploration and iterative development easier and faster. ",
-      "date_published": "2025-11-06T13:00:00Z",
+      "date_published": "2025-11-06T14:00:00Z",
       "authors": [
         {
           "name": "Solveit and Kerem Turgutlu"
@@ -3435,11 +3458,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "ac7e5692390c3912",
+      "id": "504ea704eaad91b9",
       "url": "https://www.fast.ai/posts/2025-10-30-build-to-last.html",
       "title": "Build to Last",
       "summary": " Chris Lattner on software craftsmanship and AI ",
-      "date_published": "2025-10-29T13:00:00Z",
+      "date_published": "2025-10-29T14:00:00Z",
       "authors": [
         {
           "name": "Jeremy Howard"
@@ -3516,11 +3539,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "1008db450b624643",
+      "id": "be3b2f81c40d6013",
       "url": "https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html",
       "title": "Let’s Build the GPT Tokenizer: A Complete Guide to Tokenization in LLMs",
       "summary": " A text and code version of Karpathy’s famous tokenizer video. ",
-      "date_published": "2025-10-15T13:00:00Z",
+      "date_published": "2025-10-15T14:00:00Z",
       "authors": [
         {
           "name": "Andrej Karpathy, via Solveit and Kerem Turgutlu"
@@ -3536,11 +3559,11 @@
       "_signal_feed_url": "https://www.fast.ai/"
     },
     {
-      "id": "e56ee903f7f010f6",
+      "id": "cff08e1bb1d70d69",
       "url": "https://www.fast.ai/posts/2025-10-15-solveit2.html",
       "title": "How to Solve it With Code course now available",
       "summary": " An email sent to all fast.ai forum users. ",
-      "date_published": "2025-10-14T13:00:00Z",
+      "date_published": "2025-10-14T14:00:00Z",
       "authors": [
         {
           "name": "Jeremy Howard"
@@ -4020,6 +4043,9 @@
         "Tech",
         "Artificial Intelligence",
         "Data Science",
+        "Finance",
+        "GenerativeAI",
+        "Machine Learning",
         "Python",
         "ai",
         "llm"
@@ -4498,11 +4524,11 @@
       "_signal_feed_url": "https://beabetterdev.com/"
     },
     {
-      "id": "7176c80c8ab72e3b",
+      "id": "e194386a0dc6d8da",
       "url": "https://www.fast.ai/posts/2025-02-20-fasttransform.html",
       "title": "fasttransform: Reversible Pipelines Made Simple",
       "summary": " Introducing fasttransform, a Python library that makes data transformations reversible and extensible through the power of multiple dispatch. ",
-      "date_published": "2025-02-19T13:00:00Z",
+      "date_published": "2025-02-19T14:00:00Z",
       "authors": [
         {
           "name": "Rens Dimmendaal, Hamel Husain, \u0026 Jeremy Howard"
@@ -4594,11 +4620,11 @@
       "_signal_feed_url": "https://blog.d11r.eu/"
     },
     {
-      "id": "10c597d759e08a96",
+      "id": "8ca833fac701a747",
       "url": "https://www.fast.ai/posts/2025-02-03-cpath-foundation/",
       "title": "What AI can tell us about microscope slides",
       "summary": " A friendly introduction to Foundation Models for Computational Pathology ",
-      "date_published": "2025-02-02T13:00:00Z",
+      "date_published": "2025-02-02T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -4677,5 +4703,5 @@
       "_signal_feed_url": "https://www.answer.ai/"
     }
   ],
-  "_signal_generated": "2026-12-14T12:16:10Z"
+  "_signal_generated": "2026-12-15T13:40:37Z"
 }

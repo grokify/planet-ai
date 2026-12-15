@@ -18,11 +18,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "c3f5f50d623f745c",
+      "id": "e14e6e673eaf1453",
       "url": "https://www.fast.ai/posts/2026-01-28-dark-flow/",
       "title": "Breaking the Spell of Vibe Coding",
       "summary": " Sinister variations on the positive state of flow ",
-      "date_published": "2026-01-27T13:00:00Z",
+      "date_published": "2026-01-27T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -67,11 +67,11 @@
       }
     },
     {
-      "id": "9e32950ffe1d1e18",
+      "id": "b2883bbedc88e5c8",
       "url": "https://www.fast.ai/posts/2026-01-21-reading-LLMs/",
       "title": "How To Use AI for the Ancient Art of Close Reading",
       "summary": " Experiments in reading with LLMs ",
-      "date_published": "2026-01-20T13:00:00Z",
+      "date_published": "2026-01-20T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -172,6 +172,6 @@
       "_signal_feed_url": "https://lalitm.com/"
     }
   ],
-  "_signal_generated": "2026-12-14T12:16:10Z",
+  "_signal_generated": "2026-12-15T13:40:37Z",
   "_signal_period": "2026-01"
 }

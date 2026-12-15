@@ -3,11 +3,11 @@
   "title": "Planet AI",
   "items": [
     {
-      "id": "e7b03608aed0dd78",
+      "id": "b23d5d4b0c4aa7d2",
       "url": "https://www.fast.ai/posts/2026-11-30-tutorials/",
       "title": "Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding",
       "summary": " Explore emerging advances in AI through these online tutorials, which will also be presented at NeurIPS ",
-      "date_published": "2026-11-29T13:00:00Z",
+      "date_published": "2026-11-29T14:00:00Z",
       "authors": [
         {
           "name": "Tommy C, Erik Gaasedelen, \u0026amp; Rachel Thomas"
@@ -159,11 +159,11 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
-      "id": "e59476dae0ead7c8",
+      "id": "dc191e9deb8b5297",
       "url": "https://www.fast.ai/posts/2026-11-16-solveit-launch/",
       "title": "Announcing the Public Launch of SolveIt",
       "summary": " The tool we created to build understanding and mastery for our own internal work at Answer.AI ",
-      "date_published": "2026-11-15T13:00:00Z",
+      "date_published": "2026-11-15T14:00:00Z",
       "authors": [
         {
           "name": "Jeremy Howard \u0026amp; Rachel Thomas"
@@ -296,6 +296,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-14T12:16:10Z",
+  "_signal_generated": "2026-12-15T13:40:37Z",
   "_signal_period": "2026-11"
 }

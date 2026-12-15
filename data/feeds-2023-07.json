@@ -35,28 +35,8 @@
       ],
       "_signal_feed_title": "☀️ Sunday Stopwatch ⏱️",
       "_signal_feed_url": "https://blog.d11r.eu/"
-    },
-    {
-      "id": "2566b96208ba8bae",
-      "url": "https://www.fast.ai/posts/2023-11-07-dislightenment.html",
-      "title": "AI Safety and the Age of Dislightenment",
-      "summary": " Model licensing \u0026 surveillance will likely be counterproductive by concentrating power in unsustainable ways ",
-      "date_published": "2023-07-09T14:00:00Z",
-      "authors": [
-        {
-          "name": "Jeremy Howard"
-        }
-      ],
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "Deep Learning",
-        "ai-in-society"
-      ],
-      "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
     }
   ],
-  "_signal_generated": "2026-12-14T12:16:10Z",
+  "_signal_generated": "2026-12-15T13:40:37Z",
   "_signal_period": "2023-07"
 }

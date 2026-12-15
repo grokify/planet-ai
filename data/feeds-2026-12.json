@@ -3,6 +3,26 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "269e18cdc2ad84cd",
+      "url": "https://www.fast.ai/posts/2026-12-15-ai-miserable/",
+      "title": "AI Undermines Decades of Research on Human Happiness",
+      "summary": " Understanding why the current AI trajectory is making you miserable ",
+      "date_published": "2026-12-14T14:00:00Z",
+      "authors": [
+        {
+          "name": "Rachel Thomas"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Deep Learning",
+        "ai-in-society"
+      ],
+      "_signal_feed_title": "fast.ai",
+      "_signal_feed_url": "https://www.fast.ai/"
+    },
+    {
       "id": "32690967ef4a64f8",
       "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
       "title": "A Language For Nobody",
@@ -81,11 +101,11 @@
       "_signal_feed_url": "https://lalitm.com/"
     },
     {
-      "id": "98f4cffbdfea8f9d",
+      "id": "48e793d58455d47d",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "title": "AI Undermines Decades of Research on Effective Problem Solving",
       "summary": " Problem-solving research from biology, art, \u0026 industrial design contradicts our current AI trajectory ",
-      "date_published": "2026-12-08T13:00:00Z",
+      "date_published": "2026-12-08T14:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -173,6 +193,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-14T12:16:10Z",
+  "_signal_generated": "2026-12-15T13:40:37Z",
   "_signal_period": "2026-12"
 }
