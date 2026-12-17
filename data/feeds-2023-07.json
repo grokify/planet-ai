@@ -3,26 +3,6 @@
   "title": "Planet AI",
   "items": [
     {
-      "id": "f4bd6dd514c68c58",
-      "url": "https://www.fast.ai/posts/2023-07-29-ai-centralizes-power/",
-      "title": "The real risk of AI is how it concentrates power",
-      "summary": " Moving AI ethics beyond explainability and fairness to justice ",
-      "date_published": "2023-07-28T14:00:00Z",
-      "authors": [
-        {
-          "name": "Rachel Thomas"
-        }
-      ],
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "Deep Learning",
-        "ai-in-society"
-      ],
-      "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
-    },
-    {
       "id": "1e906d2414308711",
       "url": "https://blog.d11r.eu/tech-solutions-climate/",
       "title": "Technological solutions to the climate crisis",
@@ -37,6 +17,6 @@
       "_signal_feed_url": "https://blog.d11r.eu/"
     }
   ],
-  "_signal_generated": "2026-12-16T20:44:50Z",
+  "_signal_generated": "2026-12-17T04:31:58Z",
   "_signal_period": "2023-07"
 }

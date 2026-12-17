@@ -3,6 +3,27 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "29acfad1c26a33e9",
+      "url": "https://www.fast.ai/posts/2026-12-17-neurips/",
+      "title": "A Few Highlights from NeurIPS 2026",
+      "summary": " Interesting talks and papers from the world’s largest AI research conference ",
+      "date_published": "2026-12-16T14:00:00Z",
+      "authors": [
+        {
+          "name": "Rachel Thomas"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Deep Learning",
+        "education",
+        "technical"
+      ],
+      "_signal_feed_title": "fast.ai",
+      "_signal_feed_url": "https://www.fast.ai/"
+    },
+    {
       "id": "e5105c2d9a5980b0",
       "url": "https://timdenning.substack.com/p/if-you-have-multiple-interests-do",
       "title": "If you have multiple interests, do not let anyone tell you to niche down",
@@ -293,6 +314,6 @@
       "_signal_feed_url": "https://timdenning.substack.com"
     }
   ],
-  "_signal_generated": "2026-12-16T20:44:50Z",
+  "_signal_generated": "2026-12-17T04:31:58Z",
   "_signal_period": "2026-12"
 }
