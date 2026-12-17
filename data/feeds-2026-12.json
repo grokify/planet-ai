@@ -3,6 +3,29 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "c448589be7c9506d",
+      "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+      "title": "What happens after an agent pull request merges",
+      "summary": "In 200 popular repositories, 13.7% of agent pull requests were reverted or fixed within 28 days, against 7.0% of human ones. Most of the gap was size. Human review did not predict which agent pull requests went bad. Passing CI did, a little.",
+      "date_published": "2026-12-17T16:30:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "agents",
+        "code-review",
+        "research",
+        "engineering"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "29acfad1c26a33e9",
       "url": "https://www.fast.ai/posts/2026-12-17-neurips/",
       "title": "A Few Highlights from NeurIPS 2026",
@@ -214,6 +237,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-17T12:18:24Z",
+  "_signal_generated": "2026-12-17T21:45:20Z",
   "_signal_period": "2026-12"
 }
