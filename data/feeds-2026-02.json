@@ -3,28 +3,6 @@
   "title": "Planet AI",
   "items": [
     {
-      "id": "050b28a736ef7a70",
-      "url": "https://siddhantkhare.com/writing/claude-code-permission-model-is-broken",
-      "title": "Claude Code's broken permission model",
-      "summary": "Fifty approval prompts or full shell access. Nothing in between. The permission model needs infrastructure, not prompts.",
-      "date_published": "2026-02-28T00:00:00Z",
-      "authors": [
-        {
-          "name": "Siddhant Khare"
-        }
-      ],
-      "tags": [
-        "Tech",
-        "Development",
-        "AI",
-        "security",
-        "agents",
-        "infrastructure"
-      ],
-      "_signal_feed_title": "Siddhant Khare",
-      "_signal_feed_url": "https://siddhantkhare.com"
-    },
-    {
       "id": "da402219d66be9e3",
       "url": "https://lucijagregov.com/2026/02/26/the-future-of-ai/",
       "title": "The Future of AI",
@@ -414,6 +392,6 @@
       "_signal_feed_url": "https://blog.d11r.eu/"
     }
   ],
-  "_signal_generated": "2026-12-19T16:28:47Z",
+  "_signal_generated": "2026-12-19T20:50:58Z",
   "_signal_period": "2026-02"
 }

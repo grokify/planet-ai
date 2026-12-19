@@ -3,6 +3,30 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "49b4da32dc7defbe",
+      "url": "https://siddhantkhare.com/writing/self-hosting-muse-glimmer",
+      "title": "Learnings from self-hosting Muse Glimmer: it kept pace with Sonnet",
+      "summary": "I self-hosted Meta's open 30B model on one RTX PRO 6000 rented for $9.99. Behind Claude Code it kept pace with Claude Sonnet, and low effort fixed as many tests as xhigh. What xhigh added was care: exact word counts, and reading the test output before calling a pass.",
+      "date_published": "2026-12-19T17:20:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "llm",
+        "inference",
+        "agents",
+        "speculative-decoding",
+        "vllm"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "e64666ea44a0bbee",
       "url": "https://siddhantkhare.com/writing/anthropic-quality-target-misses-bad-agent-merges",
       "title": "Anthropic's quality target misses 98% of bad agent merges",
@@ -260,6 +284,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-19T16:28:47Z",
+  "_signal_generated": "2026-12-19T20:50:58Z",
   "_signal_period": "2026-12"
 }
