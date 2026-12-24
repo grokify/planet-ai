@@ -3,6 +3,29 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "3fdec4bbff86ab26",
+      "url": "https://siddhantkhare.com/writing/chess-engine-for-my-codebase",
+      "title": "What if your codebase learned like a chess engine?",
+      "summary": "After 1,000 agent sessions, how much experience would your team keep if you switched models tomorrow?",
+      "date_published": "2026-12-24T18:25:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "agents",
+        "engineering",
+        "code-review",
+        "research"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "49b4da32dc7defbe",
       "url": "https://siddhantkhare.com/writing/self-hosting-muse-glimmer",
       "title": "Learnings from self-hosting Muse Glimmer: it kept pace with Sonnet",
@@ -284,6 +307,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-24T13:10:41Z",
+  "_signal_generated": "2026-12-24T22:27:43Z",
   "_signal_period": "2026-12"
 }
