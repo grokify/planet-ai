@@ -3,6 +3,28 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "22a5bcfc355530e9",
+      "url": "https://siddhantkhare.com/writing/how-i-traced-11-github-approvals-to-one-coding-agent",
+      "title": "How I traced 11 GitHub approvals to one coding agent",
+      "summary": "My name was on the commit and the approval, 13 seconds apart. Would your team count that as an independent review?",
+      "date_published": "2026-12-29T00:00:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "agents",
+        "code-review",
+        "security"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "393eb3f9b29d1cf1",
       "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
       "title": "Endings and Beginnings",
@@ -327,6 +349,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-29T01:27:37Z",
+  "_signal_generated": "2026-12-29T14:29:14Z",
   "_signal_period": "2026-12"
 }
