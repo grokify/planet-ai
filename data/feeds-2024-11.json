@@ -3,11 +3,11 @@
   "title": "Planet AI",
   "items": [
     {
-      "id": "2bf600261b253dbc",
+      "id": "c2793fa9bccd6db1",
       "url": "https://www.fast.ai/posts/2024-11-07-solveit.html",
       "title": "A New Chapter for fast.ai: How To Solve It With Code",
-      "summary": " fast.ai is joining Answer.AI, and we’re announcing a new kind of educational experience, ‘How To Solve It With Code’ ",
-      "date_published": "2024-11-06T14:00:00Z",
+      "summary": "fast.ai is joining Answer.AI, and we're announcing a new kind of educational experience, 'How To Solve It With Code'",
+      "date_published": "2024-11-07T00:00:00Z",
       "authors": [
         {
           "name": "Jeremy Howard"
@@ -21,7 +21,7 @@
         "courses"
       ],
       "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
+      "_signal_feed_url": "https://www.fast.ai/index.html"
     },
     {
       "id": "d1c5a62271e735c3",
@@ -38,6 +38,6 @@
       "_signal_feed_url": "https://blog.d11r.eu/"
     }
   ],
-  "_signal_generated": "2026-12-29T23:01:39Z",
+  "_signal_generated": "2026-12-30T04:49:35Z",
   "_signal_period": "2024-11"
 }

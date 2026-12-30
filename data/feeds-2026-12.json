@@ -138,32 +138,11 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
-      "id": "29acfad1c26a33e9",
-      "url": "https://www.fast.ai/posts/2026-12-17-neurips/",
-      "title": "A Few Highlights from NeurIPS 2026",
-      "summary": " Interesting talks and papers from the world’s largest AI research conference ",
-      "date_published": "2026-12-16T14:00:00Z",
-      "authors": [
-        {
-          "name": "Rachel Thomas"
-        }
-      ],
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "Deep Learning",
-        "education",
-        "technical"
-      ],
-      "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
-    },
-    {
-      "id": "269e18cdc2ad84cd",
+      "id": "a6b143a96792fa80",
       "url": "https://www.fast.ai/posts/2026-12-15-ai-miserable/",
       "title": "AI Undermines Decades of Research on Human Happiness",
-      "summary": " Understanding why the current AI trajectory is making you miserable ",
-      "date_published": "2026-12-14T14:00:00Z",
+      "summary": "Understanding why the current AI trajectory is making you miserable",
+      "date_published": "2026-12-15T00:00:00Z",
       "authors": [
         {
           "name": "Rachel Thomas"
@@ -176,7 +155,7 @@
         "ai-in-society"
       ],
       "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
+      "_signal_feed_url": "https://www.fast.ai/index.html"
     },
     {
       "id": "32690967ef4a64f8",
@@ -242,6 +221,26 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
+      "id": "a34ab2958a758bae",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "summary": "Problem-solving research from biology, art, \u0026 industrial design contradicts our current AI trajectory",
+      "date_published": "2026-12-09T00:00:00Z",
+      "authors": [
+        {
+          "name": "Rachel Thomas"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Deep Learning",
+        "ai-in-society"
+      ],
+      "_signal_feed_title": "fast.ai",
+      "_signal_feed_url": "https://www.fast.ai/index.html"
+    },
+    {
       "id": "0932e0d1cac08295",
       "url": "https://lalitm.com/staff-engineering-is-a-spectrum/",
       "title": "Staff engineering is a spectrum",
@@ -255,26 +254,6 @@
       ],
       "_signal_feed_title": "Lalit Maganti",
       "_signal_feed_url": "https://lalitm.com/"
-    },
-    {
-      "id": "48e793d58455d47d",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "title": "AI Undermines Decades of Research on Effective Problem Solving",
-      "summary": " Problem-solving research from biology, art, \u0026 industrial design contradicts our current AI trajectory ",
-      "date_published": "2026-12-08T14:00:00Z",
-      "authors": [
-        {
-          "name": "Rachel Thomas"
-        }
-      ],
-      "tags": [
-        "AI",
-        "Machine Learning",
-        "Deep Learning",
-        "ai-in-society"
-      ],
-      "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
     },
     {
       "id": "815855380def9f5e",
@@ -349,6 +328,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-29T23:01:39Z",
+  "_signal_generated": "2026-12-30T04:49:35Z",
   "_signal_period": "2026-12"
 }

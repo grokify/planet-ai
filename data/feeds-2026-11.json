@@ -3,14 +3,14 @@
   "title": "Planet AI",
   "items": [
     {
-      "id": "b23d5d4b0c4aa7d2",
+      "id": "34b39c4e2d2c5663",
       "url": "https://www.fast.ai/posts/2026-11-30-tutorials/",
       "title": "Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding",
-      "summary": " Explore emerging advances in AI through these online tutorials, which will also be presented at NeurIPS ",
-      "date_published": "2026-11-29T14:00:00Z",
+      "summary": "Explore emerging advances in AI through these online tutorials, which will also be presented at NeurIPS",
+      "date_published": "2026-11-30T00:00:00Z",
       "authors": [
         {
-          "name": "Tommy C, Erik Gaasedelen, \u0026amp; Rachel Thomas"
+          "name": "Tommy C, Erik Gaasedelen, \u0026 Rachel Thomas"
         }
       ],
       "tags": [
@@ -21,7 +21,7 @@
         "technical"
       ],
       "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
+      "_signal_feed_url": "https://www.fast.ai/index.html"
     },
     {
       "id": "638179ed51d85f3d",
@@ -159,14 +159,14 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     },
     {
-      "id": "dc191e9deb8b5297",
+      "id": "966b90e0be97ef29",
       "url": "https://www.fast.ai/posts/2026-11-16-solveit-launch/",
       "title": "Announcing the Public Launch of SolveIt",
-      "summary": " The tool we created to build understanding and mastery for our own internal work at Answer.AI ",
-      "date_published": "2026-11-15T14:00:00Z",
+      "summary": "The tool we created to build understanding and mastery for our own internal work at Answer.AI",
+      "date_published": "2026-11-16T00:00:00Z",
       "authors": [
         {
-          "name": "Jeremy Howard \u0026amp; Rachel Thomas"
+          "name": "Jeremy Howard \u0026 Rachel Thomas"
         }
       ],
       "tags": [
@@ -176,7 +176,7 @@
         "technical"
       ],
       "_signal_feed_title": "fast.ai",
-      "_signal_feed_url": "https://www.fast.ai/"
+      "_signal_feed_url": "https://www.fast.ai/index.html"
     },
     {
       "id": "96891d581df7b70c",
@@ -296,6 +296,6 @@
       "_signal_feed_url": "https://siddhantkhare.com"
     }
   ],
-  "_signal_generated": "2026-12-29T23:01:39Z",
+  "_signal_generated": "2026-12-30T04:49:35Z",
   "_signal_period": "2026-11"
 }
