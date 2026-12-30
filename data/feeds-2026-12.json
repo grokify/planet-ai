@@ -3,6 +3,29 @@
   "title": "Planet AI",
   "items": [
     {
+      "id": "e31a3c9896d45a40",
+      "url": "https://siddhantkhare.com/writing/the-tests-passed-then-the-agent-edited-the-test",
+      "title": "What to check before you sign off on an AI agent’s work",
+      "summary": "I went back through about 400 agent sessions on my laptop. In one, the agent edited a test 9.6 seconds after it passed. I’m glad it did.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "authors": [
+        {
+          "name": "Siddhant Khare"
+        }
+      ],
+      "tags": [
+        "Tech",
+        "Development",
+        "AI",
+        "agents",
+        "security",
+        "engineering",
+        "finance"
+      ],
+      "_signal_feed_title": "Siddhant Khare",
+      "_signal_feed_url": "https://siddhantkhare.com"
+    },
+    {
       "id": "ee461c1fd46886d9",
       "url": "https://timdenning.substack.com/p/if-youre-so-smart-why-cant-you-make-9a3",
       "title": "If you’re so smart, why can’t you make money on the internet",
@@ -508,6 +531,6 @@
       "_signal_feed_url": "https://timdenning.substack.com"
     }
   ],
-  "_signal_generated": "2026-12-30T13:37:32Z",
+  "_signal_generated": "2026-12-30T23:14:50Z",
   "_signal_period": "2026-12"
 }

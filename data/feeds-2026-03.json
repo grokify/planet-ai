@@ -84,28 +84,6 @@
       ]
     },
     {
-      "id": "1eb959e62af260cc",
-      "url": "https://dev.to/siddhantkcode/ai-agent-stack-you-need-context-auth-and-cognitive-debt-3l03",
-      "title": "AI Agent stack you need Context, Auth, and Cognitive Debt",
-      "summary": "Most AI content teaches you how to write prompts.  This is not that.  I've spent three years at Ona...",
-      "date_published": "2026-03-28T05:27:53Z",
-      "authors": [
-        {
-          "name": "Siddhant Khare"
-        }
-      ],
-      "tags": [
-        "Tech",
-        "Development",
-        "AI",
-        "programming",
-        "productivity",
-        "devops"
-      ],
-      "_signal_feed_title": "Siddhant Khare",
-      "_signal_feed_url": "https://siddhantkhare.com"
-    },
-    {
       "id": "90da9b06fe87682b",
       "url": "https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down",
       "title": "Thoughts on slowing the fuck down",
@@ -470,6 +448,6 @@
       "_signal_feed_url": "https://beabetterdev.com/"
     }
   ],
-  "_signal_generated": "2026-12-30T13:37:32Z",
+  "_signal_generated": "2026-12-30T23:14:50Z",
   "_signal_period": "2026-03"
 }
